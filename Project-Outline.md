@@ -1,6 +1,3 @@
----
-**Workplan**
- 
 | Task | Status | Issue Number | Lead | 
 | :--- | -----: | -----------: | ---: | 
 | <ul>Remove outdated features for `gslab_make`</ul> | | | | 
@@ -15,4 +12,3 @@
 | &downarrow; | | | | 
 | <ul>Implement new features for `gslab_make`</ul> | <ul><li> [ ] </li></ul> | | | 
 | <ul>Integrate `gslab_make` with simplified template</ul> | <ul><li> [ ] </li></ul> | | | 
----
