@@ -2,7 +2,7 @@
 
 | Task | Status | Issue Number | Lead | 
 | :--- | -----: | -----------: | ---: | 
-| <ul>Remove outdated features for `gslab_make`</ul> | | | | 
+| <ul>Remove outdated features for `gslab_make`</ul> | | [5](https://github.com/gentzkow/gslab_make/issues/5) | | 
 |   <ul><ul><li>Remove `get_externals` and `get_externals_github`</li></ul></ul>| <ul><li> [ ] </li></ul> | | <ul>**@jcconway**</ul> | 
 |   <ul><ul><li>Remove SVN-related features</li></ul></ul>| <ul><li> [ ] </li></ul> | | <ul>**@z-y-huang**</ul> | 
 |   <ul><ul><li>Flag other features for potential removal</li></ul></ul>| <ul><li> [ ] </li></ul> | | <ul>**@jcconway @z-y-huang**</ul> | 
