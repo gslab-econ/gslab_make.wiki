@@ -3,14 +3,14 @@
 | Task | Status | Issue Number | Lead | 
 | :--- | -----: | -----------: | ---: | 
 | <ul>Remove outdated features for `gslab_make`</ul> | | [5](https://github.com/gentzkow/gslab_make/issues/5) | | 
-|   <ul><ul><li>Remove `get_externals` and `get_externals_github`</li></ul></ul>| <ul><li> [ ] </li></ul> | | <ul>**@jcconway**</ul> | 
-|   <ul><ul><li>Remove SVN-related features</li></ul></ul>| <ul><li> [ ] </li></ul> | | <ul>**@z-y-huang**</ul> | 
-|   <ul><ul><li>Flag other features for potential removal</li></ul></ul>| <ul><li> [ ] </li></ul> | | <ul>**@jcconway @z-y-huang**</ul> | 
+|   <ul><ul><li>Remove `get_externals` and `get_externals_github`</li></ul></ul>| <ul><li> [X] </li></ul> | | <ul>**@jcconway**</ul> | 
+|   <ul><ul><li>Remove SVN-related features</li></ul></ul>| <ul><li> [X] </li></ul> | | <ul>**@z-y-huang**</ul> | 
+|   <ul><ul><li>Flag other features for potential removal</li></ul></ul>| <ul><li> [X] </li></ul> | | <ul>**@jcconway @z-y-huang**</ul> | 
 | &downarrow; | | | | 
-| <ul>Debug code for `gslab_make` | <ul><li> [ ] </li></ul> | | | 
+| <ul>Debug code for `gslab_make` | <ul><li> [ ] </li></ul> | [7](https://github.com/gentzkow/gslab_make/issues/7) | | 
 | &downarrow; | | | | 
 | <ul>Update unit tests for `gslab_make`</ul> | <ul><li> [ ] </li></ul> | | <ul>**@jcconway**</ul> | 
-| <ul>Refactor code for `gslab_make`</ul> | <ul><li> [ ] </li></ul> | | <ul>**@z-y-huang**</ul> | 
+| <ul>Refactor code for `gslab_make`</ul> | <ul><li> [ ] </li></ul> | [8](https://github.com/gentzkow/gslab_make/issues/7)  | <ul>**@z-y-huang**</ul> | 
 | &downarrow; | | | | 
 | <ul>Implement new features for `gslab_make`</ul> | <ul><li> [ ] </li></ul> | | | 
 | <ul>Integrate `gslab_make` with simplified template</ul> | <ul><li> [ ] </li></ul> | | | 
