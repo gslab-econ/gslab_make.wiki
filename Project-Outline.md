@@ -14,3 +14,7 @@
 | &downarrow; | | | | 
 | <ul>Implement new features for `gslab_make`</ul> | <ul><li> [ ] </li></ul> | [10](https://github.com/gentzkow/gslab_make/issues/10) | <ul>**@z-y-huang**</ul> | 
 | <ul>Integrate `gslab_make` with simplified template</ul> | <ul><li> [ ] </li></ul> | | | 
+
+## To dos
+
+* Add error trapping for Stata (and possibly other software packages). In case of Stata should scan log file to identify r(###) error messages and print a warning to the user in the case that an error is detected (maybe giving the user a chance to either abort or continue).
