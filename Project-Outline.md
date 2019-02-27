@@ -12,9 +12,5 @@
 | <ul>Update unit tests for `gslab_make`</ul> | <ul><li> [X] </li></ul> | [9](https://github.com/gentzkow/gslab_make/issues/9) | <ul>**@jcconway**</ul> | 
 | <ul>Refactor code for `gslab_make`</ul> | <ul><li> [X] </li></ul> | [8](https://github.com/gentzkow/gslab_make/issues/8)  | <ul>**@z-y-huang**</ul> | 
 | &downarrow; | | | | 
-| <ul>Implement new features for `gslab_make`</ul> | <ul><li> [ ] </li></ul> | [10](https://github.com/gentzkow/gslab_make/issues/10) | <ul>**@z-y-huang**</ul> | 
-| <ul>Integrate `gslab_make` with simplified template</ul> | <ul><li> [ ] </li></ul> | | | 
-
-## To dos
-
-* Add error trapping for Stata (and possibly other software packages). In case of Stata should scan log file to identify r(###) error messages and print a warning to the user in the case that an error is detected (maybe giving the user a chance to either abort or continue).
+| <ul>Implement new features for `gslab_make`</ul> | <ul><li> [X] </li></ul> | [10](https://github.com/gentzkow/gslab_make/issues/10) | <ul>**@z-y-huang**</ul> | 
+| <ul>Integrate `gslab_make` with simplified template</ul> | <ul><li> [X] </li></ul> | [template/11](https://github.com/gentzkow/template/issues/11)| <ul>**@z-y-huang**</ul> | 
